@@ -1,0 +1,1 @@
+Housing Price Prediction is a machine learning project that predicts the price of houses based on various features such as area, number of bedrooms, bathrooms, location, and other property-related attributes. The goal of this project is to build an accurate predictive model that helps buyers, sellers, and real estate professionals estimate property prices efficiently.
